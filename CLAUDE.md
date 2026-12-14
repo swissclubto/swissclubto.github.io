@@ -83,6 +83,29 @@ New issues go in hidden first, then are published in a later commit:
 2. In `_pages/telltale.md`, replace a placeholder with the new entry **commented out** (`# - url: ...`), and add the updated year caption commented out below the current one under `captions:`. Commit as e.g. "Add Tell Tale NNN".
 3. **Publish:** uncomment the entry, replace the old caption with the new one. Commit as e.g. "Publish Tell Tale NNN".
 
+## Preparing Gallery Images
+
+To prepare photos for a gallery (in `_gallery` or `_posts`), use the user's
+shell functions from `~/.functions_local.bash` (run via `bash -ic` so they're
+loaded) instead of calling ImageMagick directly:
+
+- `picprep input.jpg newname` → writes `assets/images/newname.webp` (fit within
+  1024 px) and `newname-th.webp` (500×375 center crop), both stripped,
+  quality 85%
+- `batchpicprep prefix [start_idx] [photographer]` → `prefix` is
+  `YYYY-MM-DD-event-name`; reads filenames from stdin, runs `picprep` on each
+  as `prefix-001`, `prefix-002`, …, and prints the `header.teaser` and
+  `gallery:` front matter (with "Photo by …" titles if a photographer is
+  given); it also copies it to the clipboard via `xclip`
+  - `start_idx` (default 0): when the event already has photos in
+    `assets/images/`, pass the highest existing number so new ones continue
+    from there (e.g. `3` → `prefix-004`, …)
+  - `photographer`: pass the photographer's name when the photos have a
+    credited photographer
+
+If a center-cropped thumbnail cuts off the subject (e.g. a tall portrait photo),
+redo that one thumbnail with a different `-gravity`.
+
 ## Automation
 
 **GitHub Actions:**
