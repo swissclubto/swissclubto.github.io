@@ -3,7 +3,8 @@ name: Deploy page
 on:
   workflow_dispatch:
   schedule:
-    - cron: 37 9 * * *
+    - cron: 37 2 * * *
+      timezone: America/Vancouver
   push:
     branches:
       - main
