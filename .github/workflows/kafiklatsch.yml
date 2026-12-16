@@ -2,7 +2,8 @@ name: Add Kafiklatsch events
 
 on:
   schedule:
-    - cron: 23 11 15 * *
+    - cron: 53 7 15 * *
+      timezone: America/Vancouver
   workflow_dispatch:
     inputs:
       year:
@@ -36,7 +37,7 @@ env:
 jobs:
   kafiklatsch:
     name: Add Kafiklatsch events
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
       pull-requests: write
