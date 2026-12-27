@@ -3,6 +3,7 @@ layout: archive
 ---
 
 {%- assign posts = site[page.collection]
+  | where_exp: "item", "item.hidden != true"
   | group_by_exp: "item", "item.date | date: '%Y'"
   | where: "name", page.year
   | map: "items"
@@ -22,16 +23,14 @@ layout: archive
       {%- if monthposts %}
         <table>
           {%- for post in monthposts -%}
-            {%- unless post.hidden %}
-              <tr>
-                <td>{{ post.date | date: "%e" }}</td>
-                <td>
-                    <a href="{{ post.url | relative_url }}" rel="permalink">
-                      {{- post.title | markdownify | remove: "<p>" | remove: "</p>" | strip_newlines -}}
-                    </a>
-                </td>
-              </tr>
-            {%- endunless -%}
+            <tr>
+              <td>{{ post.date | date: "%e" }}</td>
+              <td>
+                  <a href="{{ post.url | relative_url }}" rel="permalink">
+                    {{- post.title | markdownify | remove: "<p>" | remove: "</p>" | strip_newlines -}}
+                  </a>
+              </td>
+            </tr>
           {%- endfor %}
         </table>
       {%- endif %}

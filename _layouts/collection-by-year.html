@@ -30,9 +30,7 @@ layout: single
       {%- assign entries = entries | reverse -%}
     {%- endif -%}
     {%- for post in entries -%}
-      {%- unless post.hidden -%}
-        {%- include archive-single.html type="grid" -%}
-      {%- endunless -%}
+      {%- include archive-single.html type="grid" -%}
     {%- endfor %}
   </div>
   <a href="#page-title" class="back-to-top">{{ site.data.ui-text[site.locale].back_to_top | default: 'Back to Top' }} &uarr;</a>
