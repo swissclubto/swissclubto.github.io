@@ -86,9 +86,9 @@ footer:
     - label: Instagram
       icon: fab fa-fw fa-instagram icon-black
       url: https://www.instagram.com/swissclubto/
-    - label: Twitter
-      icon: fab fa-fw fa-twitter icon-black
-      url: https://twitter.com/swissclubto
+    - label: X
+      icon: fab fa-fw fa-x-twitter icon-black
+      url: https://x.com/swissclubto
     - label: LinkedIn
       icon: fab fa-fw fa-linkedin-in icon-black
       url: https://www.linkedin.com/company/swissclubto/
