@@ -112,7 +112,7 @@ GEM
     logger (1.7.0)
     mercenary (0.4.0)
     mini_portile2 (2.8.9)
-    minimal-mistakes-jekyll (4.26.2)
+    minimal-mistakes-jekyll (4.27.0)
       jekyll (>= 3.7, < 5.0)
       jekyll-feed (~> 0.1)
       jekyll-gist (~> 1.5)
@@ -178,7 +178,7 @@ DEPENDENCIES
   jekyll-redirect-from
   jekyll-sass-converter
   jemoji
-  minimal-mistakes-jekyll (= 4.26.2)
+  minimal-mistakes-jekyll (= 4.27.0)
 
 CHECKSUMS
   activesupport (8.0.5.2) sha256=673acec3133cc8108a03d5ae0e3a9d0f5c7f818d02db33bcfed527a6c57bcdd1
@@ -224,7 +224,7 @@ CHECKSUMS
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   mercenary (0.4.0) sha256=b25a1e4a59adca88665e08e24acf0af30da5b5d859f7d8f38fba52c28f405138
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
-  minimal-mistakes-jekyll (4.26.2) sha256=217ec797f78c82be069b4d2867d4145fb0d90d1403ab5e2ce63732c66de0d4bb
+  minimal-mistakes-jekyll (4.27.0) sha256=c4dcb21c7cf9cf93f4f28b3732640d252d466297577bcff08bc1e6898249063a
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   net-http (0.11.1) sha256=2d9b4c8547220c22943efa35447b324a8f84151a98a15159ff62f608981aac48
   net-protocol (0.4.0) sha256=f9f90c8c6f64794a45160bf422177a336db12809de3beeeaa26b88fcd2e8c853
