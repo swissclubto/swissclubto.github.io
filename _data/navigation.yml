@@ -38,16 +38,16 @@ membership:
         url: /membership/terms-and-conditions/
 
 events:
-  - title: Upcoming year
+  # - title: Upcoming year
+  #   children:
+  - title: Current year
     children:
       - title: 2027 events
         url: /events/2027/
-  - title: Current year
+  - title: Archive
     children:
       - title: 2026 events
         url: /events/2026/
-  - title: Archive
-    children:
       - title: 2025 events
         url: /events/2025/
       - title: 2024 events
